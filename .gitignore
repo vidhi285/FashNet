@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Dataset files
+data/*.csv
+data/*-images-idx3-ubyte
+data/*-labels-idx1-ubyte
