@@ -176,6 +176,4 @@ uv run python src/vidha/train.py
 The project generates visualizations to understand dataset distribution, training progress, model predictions, and classification performance.
 
 The generated plots are available in the `plots/` directory.
----
-
-**Developed as an academic project at Navrachana University.**
+(FashNet folder in 7th sem folder)
